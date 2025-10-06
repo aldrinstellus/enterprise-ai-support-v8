@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Enterprise AI Support V2 - Cyberpunk Edition",
-  description: "Next-generation AI-Powered Support Dashboard with Cyberpunk Neon Aesthetics",
-  keywords: ["support", "ticketing", "AI", "dashboard", "analytics", "cyberpunk", "neon"],
+  title: "Enterprise AI Support V8 - Testing Sandbox | Port 3006",
+  description: "Testing sandbox cloned from V6 for safe experimentation",
+  keywords: ["support", "ticketing", "AI", "dashboard", "analytics", "testing", "sandbox"],
 };
 
 export default function RootLayout({
