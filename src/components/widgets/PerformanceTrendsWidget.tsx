@@ -72,31 +72,34 @@ export function PerformanceTrendsWidget({ data }: { data: PerformanceTrendsData 
               wrapperStyle={{ fontSize: '11px', color: 'hsl(var(--muted-foreground))' }}
             />
             <Line
-              type="monotone"
+              type="linear"
               dataKey="responseTime"
-              stroke="hsl(var(--chart-1))"
-              strokeWidth={2}
+              stroke="#3b82f6"
+              strokeWidth={3}
               name="Response Time (min)"
-              dot={{ fill: 'hsl(var(--chart-1))', r: 4 }}
-              activeDot={{ r: 6 }}
+              dot={{ fill: '#3b82f6', r: 5 }}
+              activeDot={{ r: 7 }}
+              connectNulls={true}
             />
             <Line
-              type="monotone"
+              type="linear"
               dataKey="resolutionTime"
-              stroke="hsl(var(--chart-4))"
-              strokeWidth={2}
+              stroke="#10b981"
+              strokeWidth={3}
               name="Resolution Time (hr)"
-              dot={{ fill: 'hsl(var(--chart-4))', r: 4 }}
-              activeDot={{ r: 6 }}
+              dot={{ fill: '#10b981', r: 5 }}
+              activeDot={{ r: 7 }}
+              connectNulls={true}
             />
             <Line
-              type="monotone"
+              type="linear"
               dataKey="satisfaction"
-              stroke="hsl(var(--success))"
-              strokeWidth={2}
+              stroke="#f59e0b"
+              strokeWidth={3}
               name="Satisfaction (%)"
-              dot={{ fill: 'hsl(var(--success))', r: 4 }}
-              activeDot={{ r: 6 }}
+              dot={{ fill: '#f59e0b', r: 5 }}
+              activeDot={{ r: 7 }}
+              connectNulls={true}
             />
           </LineChart>
         </ResponsiveContainer>

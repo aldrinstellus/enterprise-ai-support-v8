@@ -4,34 +4,34 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project Overview
 
-**Enterprise AI Support V6** - A Claude-style AI assistant interface with multi-persona support, intelligent widget rendering, and real-time conversation management. This is a development branch forked from V4, ready for new feature development and experimentation.
+**Enterprise AI Support V8** - A Claude-style AI assistant interface with multi-persona support, intelligent widget rendering, and real-time conversation management. This is a testing branch cloned from V6 for experimentation.
 
-**Version**: 6.0.0 (forked from V4 4.0.0)
-**Port**: 3004
-**Status**: Development branch - New features
+**Version**: 8.0.0 (cloned from V6 6.0.0)
+**Port**: 3006
+**Status**: Testing branch - Sandbox for experiments
 
 ## Application URLs
 
 **IMPORTANT**: Always use the `/demo/` routes - these are the main application pages.
 
-**Development Server**: http://localhost:3004
+**Development Server**: http://localhost:3006
 
 **Demo Pages** (Main Application):
-- **C-Level Executive**: http://localhost:3004/demo/c-level
-- **CS Manager**: http://localhost:3004/demo/cs-manager
-- **Support Agent**: http://localhost:3004/demo/support-agent
+- **C-Level Executive**: http://localhost:3006/demo/c-level
+- **CS Manager**: http://localhost:3006/demo/cs-manager
+- **Support Agent**: http://localhost:3006/demo/support-agent
 
-**Note**: The root URL (http://localhost:3004) may redirect or show a landing page. All functionality is in the `/demo/` routes.
+**Note**: The root URL (http://localhost:3006) may redirect or show a landing page. All functionality is in the `/demo/` routes.
 
 ## Development Commands
 
 ### Core Development
 ```bash
-npm run dev              # Start Next.js dev server with Turbopack (port 3004)
+npm run dev              # Start Next.js dev server with Turbopack (port 3006)
 npm run dev:full         # Start both frontend and mock WebSocket server
 npm run dev:ws           # Start mock WebSocket server only
 npm run build            # Production build with Turbopack
-npm run start            # Start production server (port 3004)
+npm run start            # Start production server (port 3006)
 ```
 
 ### Code Quality
@@ -227,7 +227,7 @@ NEXT_PUBLIC_WS_URL=ws://localhost:3001
 - **Demo Mode**: The app works fully without API keys using mock data
 - **Claude SDK**: Real AI responses available when `ANTHROPIC_API_KEY` is configured (see CLAUDE-SDK-SETUP.md)
 - **Database**: Prisma schema defined but database connection optional for demo
-- **Port 3004**: Chosen to avoid conflicts with other projects on ports 3000-3003
+- **Port 3006**: Testing branch runs on port 3006 to avoid conflicts with V6 (3004), V7 (3005)
 - **No Backend**: All state managed in localStorage for demo purposes
 - **Turbopack**: Next.js 15 uses Turbopack by default for fast builds (<1s)
 
@@ -262,10 +262,12 @@ Try these persona-specific queries:
 
 ## Project Context
 
-This is V6, forked from V4 for new feature development:
+This is V8, cloned from V6 for testing and experimentation:
 - **V1/V2**: Traditional support ticket dashboard
 - **V3**: Claude-style AI chat interface with SDK integration
 - **V4**: Added multi-persona system, intelligent widget rendering, conversation management (STABLE)
-- **V6**: New features development branch (forked from V4)
+- **V6**: New features development branch (forked from V4) - port 3004
+- **V7**: Production branch with real Zoho integration - port 3005
+- **V8**: Testing sandbox (cloned from V6) - port 3006
 
-The focus is on demonstrating how an AI assistant interface can adapt to different user roles and intelligently render contextual information based on natural language queries. V6 is the experimental branch for new features before merging back to V4.
+The focus is on demonstrating how an AI assistant interface can adapt to different user roles and intelligently render contextual information based on natural language queries. V8 is a safe testing environment cloned from V6's stable codebase.
